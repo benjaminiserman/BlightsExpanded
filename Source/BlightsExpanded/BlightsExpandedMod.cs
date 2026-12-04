@@ -23,7 +23,7 @@ namespace BlightsExpanded
             }
 
             var harmony = new Harmony(Id);
-            harmony.PatchAll();
+            harmony.PatchAll(typeof(BlightsExpandedMod).Assembly);
             JobDriver_PlantWork_MakeNewToils.Apply(harmony);
         }
     }
